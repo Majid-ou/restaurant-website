@@ -3,10 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Le Gourmet | Restaurant Gastronomique &agrave; Marrakech</title>
-  <meta name="description" content="D&eacute;couvrez Le Gourmet, restaurant gastronomique &agrave; Marrakech. Cuisine raffin&eacutee, produits frais et ambiance elegante."/>
+  <title>Le Gourmet | Restaurant Gastronomique à Marrakech</title>
+  <meta name="description" content="Une table d'exception au cœur de Marrakech. Cuisine gastronomique, produits d'exception, service raffiné."/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="assets/css/style.css"/>
 </head>
@@ -15,15 +16,17 @@
   <!-- Navigation -->
   <nav class="navbar" id="navbar">
     <div class="container">
-      <a href="#" class="logo">Le <span>Gourmet</span></a>
+      <a href="#" class="logo">
+        <span class="ornament">˚₊</span>Le<span class="ornament">₊˚</span>Gourmet
+      </a>
       <ul class="nav-links">
         <li><a href="#home">Accueil</a></li>
-        <li><a href="#menu">Menu</a></li>
-        <li><a href="#reservation">R&eacute;servation</a></li>
+        <li><a href="#menu">Carte</a></li>
+        <li><a href="#reservation">Réserver</a></li>
         <li><a href="#about">À propos</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
-      <button class="nav-toggle" id="nav-toggle">
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -31,16 +34,21 @@
 
   <!-- Hero Section -->
   <section id="home" class="hero">
+    <div class="hero-overlay"></div>
     <div class="hero-content">
+      <div class="hero-ornament">
+        <span class="line"></span>
+        <span class="monogram">LG</span>
+        <span class="line"></span>
+      </div>
       <h1>Le Gourmet</h1>
-      <p class="tagline">Cuisine gastronomique &agrave; Marrakech</p>
+      <p class="tagline">UNE TABLE D'EXCEPTION AU CŒUR DE MARRAKECH</p>
       <p class="description">
-        D&eacute;couvrez une exp&eacute;rience culinaire unique o&ugrave;
-        saveurs traditionnelles et cr&e9ativit&eacute moderne se rencontrent.
+        Créativité, précision et exigence. Une cuisine gastronomique où chaque détail raconte une histoire, où chaque saveur révèle un territoire.
       </p>
       <div class="hero-buttons">
-        <a href="#menu" class="btn btn-primary">Voir le Menu</a>
-        <a href="#reservation" class="btn btn-outline">R&eacute;server une Table</a>
+        <a href="#menu" class="btn btn-primary">Découvrir la carte</a>
+        <a href="#reservation" class="btn btn-outline">Réserver</a>
       </div>
     </div>
   </section>
@@ -49,8 +57,13 @@
   <section id="menu" class="menu">
     <div class="container">
       <div class="section-header">
-        <h2>Notre <span>Menu</span></h2>
-        <p>Plats pr&eacute;par&eacute;s avec des ingr&e9dients frais et de saison</p>
+        <div class="section-ornament">
+          <span class="line"></span>
+          <span class="monogram">LG</span>
+          <span class="line"></span>
+        </div>
+        <h2>Notre<span>Carte</span></h2>
+        <p class="section-sub">Plats préparés avec des ingrédients frais et de saison</p>
       </div>
 
       <div class="menu-filters">
@@ -61,21 +74,23 @@
         <button class="filter-btn" data-filter="boissons">Boissons</button>
       </div>
 
-      <div class="menu-grid" id="menu-grid"> 
+      <div class="menu-grid" id="menu-grid">
         <!-- Entrées -->
         <div class="menu-item" data-category="entrees">
           <div class="menu-item-image">
             <img src="assets/img/Soupe-poisson.jpg" alt="Soupe de Poisson"/>
-          </div> 
+            <div class="menu-overlay"></div>
+          </div>
           <div class="menu-item-info">
             <h3>Soupe de Poisson</h3>
-            <p>Poisson frais du jour, l&eacute;gumes de saison, herbes aromatiques</p>
+            <p>Poisson frais du jour, légumes de saison, herbes aromatiques</p>
             <span class="price">85 DH</span>
           </div>
         </div>
         <div class="menu-item" data-category="entrees">
           <div class="menu-item-image">
             <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Salade Marrakchie"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Salade Marrakchie</h3>
@@ -88,30 +103,33 @@
         <div class="menu-item" data-category="plats">
           <div class="menu-item-image">
             <img src="assets/img/Tajine-agneau.jpg" alt="Tajine d'Agneau"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Tajine d'Agneau</h3>
-            <p>Agneau tendre, pruneaux, amandes et &eacute;pices orientales</p>
+            <p>Agneau tendre, pruneaux, amandes et épices orientales</p>
             <span class="price">120 DH</span>
           </div>
         </div>
         <div class="menu-item" data-category="plats">
           <div class="menu-item-image">
             <img src="assets/img/Poisson-grillé.jpeg" alt="Filet de Poisson Grillé"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
-            <h3>Filet de Poisson Grill&eacute;</h3>
-            <p>Poisson du jour, l&eacute;gumes r&фti s, citron confit</p>
+            <h3>Filet de Poisson Grillé</h3>
+            <p>Poisson du jour, légumes rôtis, citron confit</p>
             <span class="price">140 DH</span>
           </div>
         </div>
         <div class="menu-item" data-category="plats">
           <div class="menu-item-image">
             <img src="assets/img/Couscous-royal.jpeg" alt="Couscous Royal"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Couscous Royal</h3>
-            <p>Semoule fine, agneau, poulet, merguez et l&eacute;gumes</p>
+            <p>Semoule fine, agneau, poulet, merguez et légumes</p>
             <span class="price">110 DH</span>
           </div>
         </div>
@@ -120,6 +138,7 @@
         <div class="menu-item" data-category="desserts">
           <div class="menu-item-image">
             <img src="assets/img/Pâtisserie-Marocaine.jpeg" alt="Pâtisserie Marocaine"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Pâtisserie Marocaine</h3>
@@ -130,6 +149,7 @@
         <div class="menu-item" data-category="desserts">
           <div class="menu-item-image">
             <img src="assets/img/Fondant-Chocolat.jpeg" alt="Fondant au Chocolat"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Fondant au Chocolat</h3>
@@ -142,6 +162,7 @@
         <div class="menu-item" data-category="boissons">
           <div class="menu-item-image">
             <img src="assets/img/The-Menthe.jpeg" alt="Thé à la Menthe"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Thé à la Menthe</h3>
@@ -152,6 +173,7 @@
         <div class="menu-item" data-category="boissons">
           <div class="menu-item-image">
             <img src="assets/img/jus-orange.jpeg" alt="Jus d'Orange Frais"/>
+            <div class="menu-overlay"></div>
           </div>
           <div class="menu-item-info">
             <h3>Jus d'Orange Frais</h3>
@@ -167,8 +189,13 @@
   <section id="reservation" class="reservation">
     <div class="container">
       <div class="section-header">
-        <h2>R&eacute;servez <span>votre Table</span></h2>
-        <p>Offrez-vous un moment d'exception dans notre restaurant</p>
+        <div class="section-ornament">
+          <span class="line"></span>
+          <span class="monogram">LG</span>
+          <span class="line"></span>
+        </div>
+        <h2>Réservez<span>votre Table</span></h2>
+        <p class="section-sub">Offrez-vous un moment d'exception dans notre restaurant</p>
       </div>
       <form id="reservation-form" class="reservation-form">
         <div class="form-row">
@@ -207,7 +234,7 @@
           <label for="message">Message spécial</label>
           <textarea id="message" rows="3" placeholder="Allergies, occasions spéciales..."></textarea>
         </div>
-        <button type="submit" class="btn btn-primary btn-full">R&eacute;server maintenant</button>
+        <button type="submit" class="btn btn-primary btn-full">Réserver maintenant</button>
       </form>
     </div>
   </section>
@@ -217,20 +244,23 @@
     <div class="container">
       <div class="about-grid">
         <div class="about-text">
-          <h2>Notre <span>Histoire</span></h2>
+          <div class="section-ornament">
+            <span class="line"></span>
+            <span class="monogram">LG</span>
+            <span class="line"></span>
+          </div>
+          <h2>Notre<span>Histoire</span></h2>
           <p>
-            Fond&eacute; en 2024, Le Gourmet est n&eacute; de la passion de notre chef
-            pour la cuisine marocaine revisit&eacute;e avec une touche moderne.
+            Fondé en 2024, Le Gourmet est né de la passion de notre chef pour la cuisine marocaine revisitée avec une touche moderne.
           </p>
           <p>
-            Nous s&eacute;lectionnons avec soin chaque ingr&e9dient aupr&egrave;s de producteurs
-            locaux pour vous garantir des plats d'exception, sains et savoureux.
+            Nous sélectionnons avec soin chaque ingrédient auprès de producteurs locaux pour vous garantir des plats d'exception, sains et savoureux.
           </p>
           <ul class="features">
-            <li><i class="fa-solid fa-check"></i> Produits frais et locaux</li>
-            <li><i class="fa-solid fa-check"></i> Cuisine fait maison</li>
-            <li><i class="fa-solid fa-check"></i> Ambiance chaleureuse</li>
-            <li><i class="fa-solid fa-check"></i> Service attentionné</li>
+            <li><span class="feature-dot"></span> Produits frais et locaux</li>
+            <li><span class="feature-dot"></span> Cuisine fait maison</li>
+            <li><span class="feature-dot"></span> Ambiance chaleureuse</li>
+            <li><span class="feature-dot"></span> Service attentionné</li>
           </ul>
         </div>
         <div class="about-image">
@@ -247,8 +277,13 @@
   <section id="contact" class="contact">
     <div class="container">
       <div class="section-header">
-        <h2>Contactez-<span>Nous</span></h2>
-        <p>Nous serions ravis de vous accueillir</p>
+        <div class="section-ornament">
+          <span class="line"></span>
+          <span class="monogram">LG</span>
+          <span class="line"></span>
+        </div>
+        <h2>Contactez<span>Nous</span></h2>
+        <p class="section-sub">Nous serions ravis de vous accueillir</p>
       </div>
       <div class="contact-grid">
         <div class="contact-info">
@@ -256,7 +291,7 @@
             <i class="fa-solid fa-location-dot"></i>
             <div>
               <h3>Adresse</h3>
-              <p> Avenue Mohammed VI, Marrakech 40000, Maroc</p>
+              <p>Avenue Mohammed VI, Marrakech 40000, Maroc</p>
             </div>
           </div>
           <div class="contact-item">
@@ -296,7 +331,9 @@
   <footer>
     <div class="container">
       <div class="footer-content">
-        <a href="#" class="logo">Le <span>Gourmet</span></a>
+        <a href="#" class="logo">
+          <span class="ornament">˚₊</span>Le<span class="ornament">₊˚</span>Gourmet
+        </a>
         <p>&copy; 2026 Le Gourmet - Restaurant Gastronomique. Tous droits réservés.</p>
       </div>
     </div>
